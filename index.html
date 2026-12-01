@@ -209,10 +209,15 @@
     }
 
     .logo {
-      width: 48px;
-      height: 48px;
-      margin: 0 12px 0 0;
+      width: 40px;
+      height: 40px;
+      margin: 0 16px 8px 0;
       object-fit: contain;
+      transition: transform 0.25s ease;
+    }
+
+    .logo:hover {
+      transform: translateY(-3px) scale(1.08);
     }
 
     .skill h4 {
@@ -481,8 +486,7 @@
           </div>
           <div class="col-12 col-md-6 col-lg-5">
             <div class="service-card reveal" style="transition-delay: 80ms">
-              <img src="https://img.icons8.com/color/100/flutter.png" alt="" class="imgcard img-fluid"
-                onerror="this.style.display='none'" />
+              <img src="pics/icons/flutter.svg" alt="" class="imgcard img-fluid" />
               <h4>Mobile Development</h4>
               <p class="inter-small mb-0 mt-2">
                 Production-ready mobile applications with Flutter and React Native (Expo) for Android and iOS.
@@ -500,50 +504,60 @@
           <div class="col-12 col-md-6 skill reveal">
             <h4>MOBILE</h4>
             <div class="logo-container">
-              <img src="https://img.icons8.com/color/100/flutter.png" alt="Flutter logo" class="logo"
-                onerror="this.style.display='none'" />
+              <img src="pics/icons/flutter.svg" alt="Flutter" title="Flutter" class="logo" loading="lazy" />
+              <img src="pics/icons/react.svg" alt="React Native" title="React Native" class="logo" loading="lazy" />
+              <img src="pics/icons/expo.svg" alt="Expo" title="Expo" class="logo" loading="lazy" />
             </div>
             <p class="inter-small">Flutter, Bloc, MVVM, Retrofit, Dio, React Native (Expo)</p>
           </div>
           <div class="col-12 col-md-6 skill reveal">
             <h4>WEB</h4>
             <div class="logo-container">
-              <img src="pics/Filament Laravel.png" alt="Filament logo" class="logo" style="width: 90px" />
+              <img src="pics/icons/vuedotjs.svg" alt="Vue" title="Vue" class="logo" loading="lazy" />
+              <img src="pics/icons/nextdotjs.svg" alt="Next.js" title="Next.js" class="logo" loading="lazy" />
+              <img src="pics/icons/typescript.svg" alt="TypeScript" title="TypeScript" class="logo" loading="lazy" />
+              <img src="pics/icons/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" class="logo" loading="lazy" />
+              <img src="pics/icons/tanstack.svg" alt="TanStack" title="TanStack" class="logo" loading="lazy" />
+              <img src="pics/icons/livewire.svg" alt="Livewire" title="Livewire" class="logo" loading="lazy" />
+              <img src="pics/Filament Laravel.png" alt="Filament" title="Filament" class="logo" style="width: 72px" loading="lazy" />
             </div>
             <p class="inter-small">Vue, Next.js, TypeScript, Tailwind, TanStack, Filament, Livewire</p>
           </div>
           <div class="col-12 col-md-6 skill reveal">
             <h4>BACKEND</h4>
             <div class="logo-container">
-              <img src="https://img.icons8.com/fluency/100/laravel.png" alt="Laravel logo" class="logo"
-                onerror="this.style.display='none'" />
+              <img src="pics/icons/laravel.svg" alt="Laravel" title="Laravel" class="logo" loading="lazy" />
+              <img src="pics/icons/dotnet.svg" alt="ASP.NET Core" title="ASP.NET Core" class="logo" loading="lazy" />
+              <img src="pics/icons/python.svg" alt="Python" title="Python" class="logo" loading="lazy" />
+              <img src="pics/icons/fastapi.svg" alt="FastAPI" title="FastAPI" class="logo" loading="lazy" />
             </div>
             <p class="inter-small">Laravel, ASP.NET Core, Python, FastAPI</p>
           </div>
           <div class="col-12 col-md-6 skill reveal">
             <h4>DATABASES</h4>
             <div class="logo-container">
-              <img src="pics/icons8-mysql-logo-100.png" alt="MySQL logo" class="logo" />
-              <img src="https://img.icons8.com/color/100/postgreesql.png" alt="PostgreSQL logo" class="logo"
-                onerror="this.style.display='none'" />
+              <img src="pics/icons/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" class="logo" loading="lazy" />
+              <img src="pics/icons/mysql.svg" alt="MySQL" title="MySQL" class="logo" loading="lazy" />
             </div>
             <p class="inter-small">PostgreSQL, PostGIS, MySQL</p>
           </div>
           <div class="col-12 col-md-6 skill reveal">
             <h4>CLOUD</h4>
             <div class="logo-container">
-              <img src="https://img.icons8.com/color/100/amazon-web-services.png" alt="AWS logo" class="logo"
-                onerror="this.style.display='none'" />
-              <img src="https://img.icons8.com/color/100/docker.png" alt="Docker logo" class="logo"
-                onerror="this.style.display='none'" />
+              <img src="pics/icons/docker.svg" alt="Docker" title="Docker" class="logo" loading="lazy" />
+              <img src="pics/icons/cloudflare.svg" alt="Cloudflare" title="Cloudflare" class="logo" loading="lazy" />
+              <img src="pics/icons/hostinger.svg" alt="Hostinger" title="Hostinger" class="logo" loading="lazy" />
+              <img src="pics/icons/coolify.svg" alt="Coolify" title="Coolify" class="logo" loading="lazy" />
             </div>
             <p class="inter-small">Docker, AWS, Cloudflare, Hostinger, Coolify</p>
           </div>
           <div class="col-12 col-md-6 skill reveal">
             <h4>TOOLS</h4>
             <div class="logo-container">
-              <img src="pics/icons8-git-100.png" alt="Git logo" class="logo" />
-              <img src="pics/icons8-github-100.png" alt="GitHub logo" class="logo" />
+              <img src="pics/icons/git.svg" alt="Git" title="Git" class="logo" loading="lazy" />
+              <img src="pics/icons/github.svg" alt="GitHub" title="GitHub" class="logo" loading="lazy" />
+              <img src="pics/icons/gitlab.svg" alt="GitLab" title="GitLab" class="logo" loading="lazy" />
+              <img src="pics/icons/claude.svg" alt="Claude Code" title="Claude Code" class="logo" loading="lazy" />
             </div>
             <p class="inter-small">GitLab, GitHub, Claude Code, Codex, AI agent skills</p>
           </div>

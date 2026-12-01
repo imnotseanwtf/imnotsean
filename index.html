@@ -176,23 +176,40 @@
 
     .service-card {
       height: 100%;
-      min-height: 360px;
-      max-width: 360px;
-      margin: 0 auto;
-      padding: 32px 24px;
+      padding: 32px 28px;
       border: 1px solid var(--line);
       border-radius: var(--radius);
       text-align: center;
       display: flex;
       flex-direction: column;
       align-items: center;
-      justify-content: center;
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      justify-content: flex-start;
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
     }
 
     .service-card:hover {
       transform: translateY(-4px);
+      border-color: #cfcfcf;
       box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+    }
+
+    .service-card h4 {
+      font-size: 21px;
+      font-weight: 600;
+      margin: 0;
+    }
+
+    .svc-icons {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+
+    .svc-icon {
+      width: 40px;
+      height: 40px;
+      object-fit: contain;
     }
 
     .imgcard {
@@ -218,6 +235,13 @@
 
     .logo:hover {
       transform: translateY(-3px) scale(1.08);
+    }
+
+    .skill-box {
+      height: 100%;
+      padding: 22px 22px 18px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
     }
 
     .skill h4 {
@@ -266,7 +290,7 @@
 
     .panel-head img {
       height: auto;
-      max-height: 56px;
+      max-height: 64px;
       width: auto;
       max-width: 100%;
     }
@@ -469,6 +493,9 @@
               I work with Claude Code, Codex and agent skills to ship quickly, and I take ownership of complex features
               in fast-paced teams.
             </p>
+            <p class="inter-small reveal mb-0">
+              <strong>Education:</strong> BS in Information Technology, Saint Vincent College of Cabuyao, 2022 - 2026.
+            </p>
           </div>
         </div>
       </div>
@@ -476,25 +503,38 @@
 
     <section class="block" id="services">
       <div class="container text-center">
-        <div class="roboto-mono-small head reveal">SERVICES OFFERS</div>
+        <div class="roboto-mono-small head reveal">SERVICES</div>
         <div class="row g-4 justify-content-center">
-          <div class="col-12 col-md-6 col-lg-5">
+          <div class="col-12 col-lg-6">
             <div class="service-card reveal">
-              <img src="pics/download.png" alt="" class="imgcard img-fluid" />
-              <h4>Full Stack Development</h4>
-              <p class="inter-small mb-0 mt-2">
-                Production-ready full stack applications with Laravel, ASP.NET Core, FastAPI, Vue, Next.js, Filament and
-                Tailwind, on PostgreSQL or MySQL, shipped with Docker and AWS.
-              </p>
+              <div class="svc-icons"><img src="pics/icons/laravel.svg" alt="" class="svc-icon" loading="lazy" /><img src="pics/icons/vuedotjs.svg" alt="" class="svc-icon" loading="lazy" /><img src="pics/icons/nextdotjs.svg" alt="" class="svc-icon" loading="lazy" /></div>
+              <h4>Full-Stack Web Development</h4>
+              <p class="inter-small mb-3 mt-2">Production-ready web applications, from database design to deployment, including internal systems, dashboards and customer-facing sites.</p>
+              <ul class="chips justify-content-center"><li>Laravel</li><li>Vue</li><li>Next.js</li><li>Filament</li><li>Tailwind</li></ul>
             </div>
           </div>
-          <div class="col-12 col-md-6 col-lg-5">
+          <div class="col-12 col-lg-6">
             <div class="service-card reveal" style="transition-delay: 80ms">
-              <img src="pics/icons/flutter.svg" alt="" class="imgcard img-fluid" />
+              <div class="svc-icons"><img src="pics/icons/flutter.svg" alt="" class="svc-icon" loading="lazy" /><img src="pics/icons/react.svg" alt="" class="svc-icon" loading="lazy" /></div>
               <h4>Mobile Development</h4>
-              <p class="inter-small mb-0 mt-2">
-                Production-ready mobile applications with Flutter and React Native (Expo) for Android and iOS.
-              </p>
+              <p class="inter-small mb-3 mt-2">Cross-platform Android and iOS apps with clean architecture, state management and API integration.</p>
+              <ul class="chips justify-content-center"><li>Flutter</li><li>React Native</li><li>Bloc</li><li>MVVM</li></ul>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6">
+            <div class="service-card reveal">
+              <div class="svc-icons"><img src="pics/icons/fastapi.svg" alt="" class="svc-icon" loading="lazy" /><img src="pics/icons/dotnet.svg" alt="" class="svc-icon" loading="lazy" /><img src="pics/icons/python.svg" alt="" class="svc-icon" loading="lazy" /></div>
+              <h4>API and Backend Engineering</h4>
+              <p class="inter-small mb-3 mt-2">Secure, well-structured REST APIs and real-time features that web and mobile apps can rely on.</p>
+              <ul class="chips justify-content-center"><li>FastAPI</li><li>ASP.NET Core</li><li>PostgreSQL</li><li>MySQL</li><li>WebSockets</li></ul>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6">
+            <div class="service-card reveal" style="transition-delay: 80ms">
+              <div class="svc-icons"><img src="pics/icons/claude.svg" alt="" class="svc-icon" loading="lazy" /><img src="pics/icons/docker.svg" alt="" class="svc-icon" loading="lazy" /><img src="pics/icons/cloudflare.svg" alt="" class="svc-icon" loading="lazy" /></div>
+              <h4>AI-Assisted Delivery and Deployment</h4>
+              <p class="inter-small mb-3 mt-2">AI-native development with Claude Code and Codex to ship faster, then Dockerized releases to the cloud.</p>
+              <ul class="chips justify-content-center"><li>Claude Code</li><li>Codex</li><li>Docker</li><li>AWS</li><li>Cloudflare</li></ul>
             </div>
           </div>
         </div>
@@ -505,7 +545,7 @@
       <div class="container">
         <div class="text-center roboto-mono-small head reveal">SKILLS</div>
         <div class="row g-4">
-          <div class="col-12 col-md-6 skill reveal">
+          <div class="col-12 col-md-6 skill reveal"><div class="skill-box">
             <h4>MOBILE</h4>
             <div class="logo-container">
               <img src="pics/icons/flutter.svg" alt="Flutter" title="Flutter" class="logo" loading="lazy" />
@@ -513,8 +553,9 @@
               <img src="pics/icons/expo.svg" alt="Expo" title="Expo" class="logo" loading="lazy" />
             </div>
             <p class="inter-small">Flutter, Bloc, MVVM, Retrofit, Dio, React Native (Expo)</p>
+            </div>
           </div>
-          <div class="col-12 col-md-6 skill reveal">
+          <div class="col-12 col-md-6 skill reveal"><div class="skill-box">
             <h4>WEB</h4>
             <div class="logo-container">
               <img src="pics/icons/vuedotjs.svg" alt="Vue" title="Vue" class="logo" loading="lazy" />
@@ -526,8 +567,9 @@
               <img src="pics/Filament Laravel.png" alt="Filament" title="Filament" class="logo" style="width: 72px" loading="lazy" />
             </div>
             <p class="inter-small">Vue, Next.js, TypeScript, Tailwind, TanStack, Filament, Livewire</p>
+            </div>
           </div>
-          <div class="col-12 col-md-6 skill reveal">
+          <div class="col-12 col-md-6 skill reveal"><div class="skill-box">
             <h4>BACKEND</h4>
             <div class="logo-container">
               <img src="pics/icons/laravel.svg" alt="Laravel" title="Laravel" class="logo" loading="lazy" />
@@ -536,16 +578,18 @@
               <img src="pics/icons/fastapi.svg" alt="FastAPI" title="FastAPI" class="logo" loading="lazy" />
             </div>
             <p class="inter-small">Laravel, ASP.NET Core, Python, FastAPI</p>
+            </div>
           </div>
-          <div class="col-12 col-md-6 skill reveal">
+          <div class="col-12 col-md-6 skill reveal"><div class="skill-box">
             <h4>DATABASES</h4>
             <div class="logo-container">
               <img src="pics/icons/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" class="logo" loading="lazy" />
               <img src="pics/icons/mysql.svg" alt="MySQL" title="MySQL" class="logo" loading="lazy" />
             </div>
             <p class="inter-small">PostgreSQL, PostGIS, MySQL</p>
+            </div>
           </div>
-          <div class="col-12 col-md-6 skill reveal">
+          <div class="col-12 col-md-6 skill reveal"><div class="skill-box">
             <h4>CLOUD</h4>
             <div class="logo-container">
               <img src="pics/icons/docker.svg" alt="Docker" title="Docker" class="logo" loading="lazy" />
@@ -554,8 +598,9 @@
               <img src="pics/icons/coolify.svg" alt="Coolify" title="Coolify" class="logo" loading="lazy" />
             </div>
             <p class="inter-small">Docker, AWS, Cloudflare, Hostinger, Coolify</p>
+            </div>
           </div>
-          <div class="col-12 col-md-6 skill reveal">
+          <div class="col-12 col-md-6 skill reveal"><div class="skill-box">
             <h4>TOOLS</h4>
             <div class="logo-container">
               <img src="pics/icons/git.svg" alt="Git" title="Git" class="logo" loading="lazy" />
@@ -564,6 +609,7 @@
               <img src="pics/icons/claude.svg" alt="Claude Code" title="Claude Code" class="logo" loading="lazy" />
             </div>
             <p class="inter-small">GitLab, GitHub, Claude Code, Codex, AI agent skills</p>
+            </div>
           </div>
         </div>
       </div>

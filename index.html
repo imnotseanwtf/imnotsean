@@ -5,400 +5,714 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <title>Sean Gulliver Doctora | AI-Native Full-Stack Engineer</title>
+  <meta name="description"
+    content="Sean Gulliver P. Doctora is a full-stack engineer building web and mobile applications with Laravel, ASP.NET Core, FastAPI, Vue and Flutter, using AI across the whole workflow." />
+  <link rel="icon" href="pics/hapi.jpg" />
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
     integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous" />
-  <title>Sean Gulliver Doctora</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Playwrite+DE+Grund:wght@100..400&family=Playwrite+NG+Modern:wght@100..400&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playwrite+DE+Grund:wght@100..400&family=Roboto+Mono:wght@400;500&display=swap"
     rel="stylesheet" />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Playwrite+DE+Grund:wght@100..400&family=Playwrite+NG+Modern:wght@100..400&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
-    rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet" />
-</head>
-<style>
-  .playwrite-de-grund-title {
-    font-family: "Playwrite DE Grund", cursive;
-    font-optical-sizing: auto;
-    font-weight: 400;
-    font-style: normal;
-    font-size: 30px;
-  }
-
-  .roboto-mono {
-    font-family: "Roboto Mono", monospace;
-    font-optical-sizing: auto;
-    font-weight: 400;
-    font-style: normal;
-    font-size: 60px;
-  }
-
-  .roboto-mono-small {
-    font-family: "Roboto Mono", monospace;
-    font-optical-sizing: auto;
-    font-weight: 400;
-    font-style: normal;
-    font-size: 40px;
-  }
-
-  .hapi {
-    max-width: 100%;
-    height: auto;
-  }
-
-  .book {
-    max-width: 100%;
-    height: auto;
-  }
-
-  .inter {
-    font-family: "Inter", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 400;
-    font-style: normal;
-    font-variation-settings: "slnt" 0;
-    font-size: 30px;
-  }
-
-  .inter-small {
-    font-family: "Inter", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 400;
-    font-style: normal;
-    font-variation-settings: "slnt" 0;
-    font-size: 18px;
-  }
-
-  .button-89 {
-    --b: 3px;
-    --s: 0.5em;
-    --color: #373b44;
-
-    padding: calc(0.5em + var(--s)) calc(0.9em + var(--s));
-    color: var(--color);
-    --_p: var(--s);
-    background: conic-gradient(from 90deg at var(--b) var(--b),
-        #0000 90deg,
-        var(--color) 0) var(--_p) var(--_p) / calc(100% - var(--b) - 2 * var(--_p)) calc(100% - var(--b) - 2 * var(--_p));
-    transition: 0.3s linear, color 0s, background-color 0s;
-    outline: var(--b) solid #0000;
-    outline-offset: 0.6em;
-    font-size: 16px;
-
-    border: 0;
-
-    user-select: none;
-    -webkit-user-select: none;
-    touch-action: manipulation;
-    display: inline-block;
-    text-decoration: none;
-  }
-
-  .button-89:hover,
-  .button-89:focus-visible {
-    --_p: 0px;
-    outline-color: var(--color);
-    outline-offset: 0.05em;
-  }
-
-  .button-89:active {
-    background: var(--color);
-    color: #fff;
-  }
-
-  .service {
-    min-height: 70vh;
-    padding: 40px 0;
-  }
-
-  .card {
-    height: 500px;
-    width: 100%;
-    max-width: 300px;
-    border-radius: 10px;
-    overflow: hidden;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    transition: box-shadow 0.3s ease;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    margin: 0 auto;
-    text-align: center;
-  }
-
-  .imgcard {
-    margin-bottom: 40px;
-    max-width: 120px;
-    height: auto;
-  }
-
-  .card:hover {
-    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
-  }
-
-  .logo-container {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: start;
-    align-items: center;
-  }
-
-  .logo {
-    width: 70px;
-    height: 70px;
-    margin: 10px;
-    object-fit: contain;
-  }
-
-  .project-item {
-    padding: 20px 0;
-  }
-
-  .project-item h4 {
-    font-family: "Inter", sans-serif;
-    font-weight: 600;
-  }
-
-  @media (max-width: 768px) {
-    .roboto-mono {
-      font-size: 40px;
+  <script>document.documentElement.classList.add("js");</script>
+  <style>
+    :root {
+      --ink: #1a1a1a;
+      --muted: #5f6368;
+      --line: #e3e3e3;
+      --soft: #f6f6f6;
+      --radius: 12px;
     }
 
-    .roboto-mono-small {
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 76px;
+    }
+
+    body {
+      color: var(--ink);
+      font-family: "Inter", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--ink);
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 3px;
+    }
+
+    .playwrite-de-grund-title {
+      font-family: "Playwrite DE Grund", cursive;
+      font-weight: 400;
       font-size: 30px;
     }
 
+    .roboto-mono {
+      font-family: "Roboto Mono", monospace;
+      font-weight: 400;
+      font-size: 60px;
+      line-height: 1.15;
+    }
+
+    .roboto-mono-small {
+      font-family: "Roboto Mono", monospace;
+      font-weight: 400;
+      font-size: 40px;
+      line-height: 1.2;
+    }
+
     .inter {
-      font-size: 24px;
+      font-size: 30px;
     }
 
     .inter-small {
+      font-size: 18px;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    /* Top bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .topbar .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 60px;
+    }
+
+    .topbar .name {
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .topbar ul {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .topbar ul a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .topbar ul a:hover {
+      color: var(--ink);
+    }
+
+    /* Buttons (original style) */
+    .button-89 {
+      --b: 3px;
+      --s: 0.5em;
+      --color: #373b44;
+      padding: calc(0.5em + var(--s)) calc(0.9em + var(--s));
+      color: var(--color);
+      --_p: var(--s);
+      background: conic-gradient(from 90deg at var(--b) var(--b), #0000 90deg, var(--color) 0) var(--_p) var(--_p) / calc(100% - var(--b) - 2 * var(--_p)) calc(100% - var(--b) - 2 * var(--_p));
+      transition: 0.3s linear, color 0s, background-color 0s;
+      outline: var(--b) solid #0000;
+      outline-offset: 0.6em;
+      font-size: 16px;
+      border: 0;
+      user-select: none;
+      -webkit-user-select: none;
+      touch-action: manipulation;
+      display: inline-block;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .button-89:hover,
+    .button-89:focus-visible {
+      --_p: 0px;
+      outline-color: var(--color);
+      outline-offset: 0.05em;
+    }
+
+    .button-89:active {
+      background: var(--color);
+      color: #fff;
+    }
+
+    /* Layout */
+    .hero {
+      min-height: calc(100dvh - 60px);
+      display: flex;
+      align-items: center;
+      padding: 40px 0 64px;
+    }
+
+    .hapi,
+    .book {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .block {
+      padding: 96px 0;
+    }
+
+    .head {
+      margin-bottom: 40px;
+    }
+
+    .service-card {
+      height: 100%;
+      min-height: 360px;
+      max-width: 360px;
+      margin: 0 auto;
+      padding: 32px 24px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+    }
+
+    .imgcard {
+      max-width: 96px;
+      height: auto;
+      margin-bottom: 24px;
+    }
+
+    .logo-container {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      min-height: 52px;
+    }
+
+    .logo {
+      width: 48px;
+      height: 48px;
+      margin: 0 12px 0 0;
+      object-fit: contain;
+    }
+
+    .skill h4 {
+      font-size: 14px;
+      letter-spacing: 0.08em;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .skill p {
+      margin: 0;
       font-size: 16px;
     }
 
-    .container {
-      padding-left: 15px;
-      padding-right: 15px;
+    /* Experience and projects */
+    .panel {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 32px;
     }
 
-    .card {
+    .panel-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 24px;
+      margin-bottom: 24px;
+    }
+
+    .panel-head h3 {
+      font-size: 24px;
+      font-weight: 600;
+      margin: 0;
+    }
+
+    .panel-head .when {
+      font-family: "Roboto Mono", monospace;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .panel-head img {
       height: auto;
-      width: 100%;
+      max-height: 56px;
+      width: auto;
+      max-width: 100%;
     }
 
-    .project-item .d-flex {
-      flex-direction: column;
-      align-items: flex-start !important;
+    .item {
+      padding: 20px 0;
+      border-top: 1px solid var(--line);
     }
 
-    .project-item .d-flex img {
-      margin-bottom: 15px;
-      margin-right: 0 !important;
+    .item:first-of-type {
+      border-top: 0;
+      padding-top: 0;
     }
-  }
-</style>
+
+    .item:last-child {
+      padding-bottom: 0;
+    }
+
+    .item h4 {
+      font-size: 19px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .item p {
+      margin: 0 0 10px;
+      font-size: 16px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .chips li {
+      font-family: "Roboto Mono", monospace;
+      font-size: 12.5px;
+      padding: 3px 10px;
+      background: var(--soft);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--ink);
+    }
+
+    .item a,
+    .panel a {
+      text-underline-offset: 3px;
+    }
+
+    .mail {
+      font-family: "Roboto Mono", monospace;
+      font-size: clamp(20px, 4.4vw, 40px);
+      word-break: break-word;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 28px 0 40px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* Reveal on scroll (skipped when reduced motion is on) */
+    @media (prefers-reduced-motion: no-preference) {
+      .js .reveal {
+        opacity: 0;
+        transform: translateY(18px);
+        transition: opacity 0.6s ease, transform 0.6s ease;
+      }
+
+      .js .reveal.in {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .service-card {
+        transition: none;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .roboto-mono {
+        font-size: 38px;
+      }
+
+      .roboto-mono-small {
+        font-size: 28px;
+      }
+
+      .inter {
+        font-size: 22px;
+      }
+
+      .inter-small {
+        font-size: 16px;
+      }
+
+      .hero {
+        min-height: 0;
+        padding: 24px 0 48px;
+      }
+
+      .block {
+        padding: 56px 0;
+      }
+
+      .head {
+        margin-bottom: 28px;
+      }
+
+      .panel {
+        padding: 22px 18px;
+      }
+
+      .topbar ul {
+        gap: 14px;
+      }
+
+      .topbar ul a {
+        font-size: 14px;
+      }
+
+      .service-card {
+        min-height: 0;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .topbar ul li:nth-child(2) {
+        display: none;
+      }
+    }
+  </style>
+</head>
 
 <body>
-  <div class="container">
-    <div class="row">
-      <div class="col-12 col-md-6">
-        <div class="container" style="margin-top: 200px">
-          <div class="playwrite-de-grund-title">Hey! .......</div>
-          <br />
-          <div class="roboto-mono">
-            I am Sean <br />
-            Gulliver Doctora
-          </div>
-          <p class="inter">an AI-Native Full-Stack Engineer</p>
-          <form action="https://imnotseanwtf.github.io/imnotsean/Sean-Gulliver-Doctora.pdf" method="get">
-            <button class="button-89 mt-2" type="submit">Get CV</button>
-          </form>
-        </div>
-      </div>
-      <div class="col-12 col-md-6">
-        <img src="pics/hapi.jpg" alt="" srcset="" class="mt-5 hapi img-fluid" />
-      </div>
+  <header class="topbar">
+    <div class="container">
+      <a class="name" href="#top">Sean Doctora</a>
+      <nav aria-label="Sections">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+        </ul>
+      </nav>
     </div>
-  </div>
+  </header>
 
-  <div class="container" style="margin-top: 200px">
-    <div class="row">
-      <div class="col-12 col-md-6">
-        <img src="pics/book.jpg" alt="" class="book img-fluid" />
-      </div>
-      <div class="col-12 col-md-6">
-        <div class="roboto-mono-small">
-          Let Me <br />Introduce <br />Myself
-        </div>
-        <p class="inter-small mt-5">
-          My name is Sean Gulliver Doctora. I am a Full-Stack Engineer who <br />
-          uses AI across the whole development workflow.
-        </p>
-        <p class="inter-small mt-4">
-          I build web and mobile applications with Laravel, <br />
-          ASP.NET Core, FastAPI, Vue, Next.js and Flutter, <br />
-          using Claude Code, Codex and agent skills <br />
-          to ship fast and take ownership of complex features.
-        </p>
-        <form action="https://imnotseanwtf.github.io/imnotsean/Sean-Gulliver-Doctora.pdf" method="get">
-          <button class="button-89 mt-2" type="submit">Download CV</button>
-        </form>
-      </div>
-    </div>
-  </div>
-  <div class="text-center" style="margin-top: 200px">
-    <div class="roboto-mono-small">SERVICES OFFERS</div>
-    <div class="container service">
-      <div class="row justify-content-center align-items-center g-4">
-        <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center">
-          <div class="card">
-            <img src="pics/download.png" alt="" class="imgcard img-fluid" />
-            <h4>Full Stack Development</h4>
-            <p class="m-3 inter-small">
-              I Build and Publish <br />
-              production-ready Full Stack <br />
-              Applications with Laravel, <br />
-              ASP.NET Core, FastAPI, Vue, <br />
-              Next.js, Filament, Tailwind, <br />
-              PostgreSQL, MySQL, <br />
-              RESTful APIs, WebSockets, <br />
-              Docker, and AWS
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-12 col-md-6">
+            <div class="playwrite-de-grund-title reveal">Hey! .......</div>
+            <div class="roboto-mono mt-3 reveal">
+              I am Sean <br />
+              Gulliver Doctora
+            </div>
+            <p class="inter mt-3 reveal">an AI-Native Full-Stack Engineer</p>
+            <p class="inter-small reveal">
+              I build web and mobile applications with Laravel, ASP.NET Core, FastAPI, Vue and Flutter, using AI across
+              the whole development workflow.
             </p>
+            <a class="button-89 mt-2 reveal" href="Sean-Gulliver-Doctora.pdf">Get CV</a>
+          </div>
+          <div class="col-12 col-md-6 text-center">
+            <img src="pics/hapi.jpg" alt="Hand-drawn character typing on a laptop" class="hapi img-fluid reveal" />
           </div>
         </div>
-        <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center">
-          <div class="card">
-            <img src="https://img.icons8.com/color/100/flutter.png" alt="" class="imgcard img-fluid" />
-            <h4>Mobile Development</h4>
-            <p class="m-3 inter-small">
-              I Build and Publish <br />
-              production-ready Mobile <br />
-              Applications with Flutter <br />
-              and React Native (Expo)
+      </div>
+    </section>
+
+    <section class="block" style="padding-top: 0">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-12 col-md-5 text-center text-md-start">
+            <img src="pics/book.jpg" alt="Hand-drawn character reading a book" class="book img-fluid reveal"
+              style="max-width: 340px" loading="lazy" />
+          </div>
+          <div class="col-12 col-md-7">
+            <div class="roboto-mono-small reveal">Let Me <br />Introduce <br />Myself</div>
+            <p class="inter-small mt-4 reveal">
+              My name is Sean Gulliver Doctora. I am a Full-Stack Engineer who uses AI across the whole development
+              workflow, from coding and debugging to code review and delivery.
+            </p>
+            <p class="inter-small reveal">
+              I work with Claude Code, Codex and agent skills to ship quickly, and I take ownership of complex features
+              in fast-paced teams.
             </p>
           </div>
         </div>
       </div>
-    </div>
-  </div>
+    </section>
 
-  <div class="text-center" style="margin-top: 80px">
-    <div class="roboto-mono-small">SKILLS</div>
-  </div>
-  <div class="container mt-5">
-    <h4 class="mb-3" style="text-align: left;">MOBILE</h4>
-    <div class="logo-container mb-2">
-      <img src="https://img.icons8.com/color/100/flutter.png" alt="Flutter logo" class="logo" />
-    </div>
-    <p class="inter-small">Flutter, Bloc, MVVM, Retrofit, Dio, React Native (Expo)</p>
-    <h4 class="mt-4 mb-3" style="text-align: left;">WEB</h4>
-    <div class="logo-container mb-2">
-      <img src="pics/Filament Laravel.png" alt="Filament logo" class="logo" style="width: 120px; height: 80px;" />
-    </div>
-    <p class="inter-small">Vue, Next.js, TypeScript, Tailwind, TanStack, Filament, Livewire</p>
-    <h4 class="mt-4 mb-3" style="text-align: left;">BACKEND</h4>
-    <div class="logo-container mb-2">
-      <img src="https://img.icons8.com/fluency/100/laravel.png" alt="Laravel logo" class="logo" />
-    </div>
-    <p class="inter-small">Laravel, ASP.NET Core, Python, FastAPI</p>
-    <h4 class="mt-4 mb-3" style="text-align: left;">DATABASES</h4>
-    <div class="logo-container mb-2">
-      <img src="pics/icons8-mysql-logo-100.png" alt="MySQL logo" class="logo" />
-      <img src="https://img.icons8.com/color/100/postgreesql.png" alt="PostgreSQL logo" class="logo" />
-    </div>
-    <p class="inter-small">PostgreSQL, PostGIS, MySQL</p>
-    <h4 class="mt-4 mb-3" style="text-align: left;">CLOUD</h4>
-    <div class="logo-container mb-2">
-      <img src="https://img.icons8.com/color/100/amazon-web-services.png" alt="AWS logo" class="logo" />
-      <img src="https://img.icons8.com/color/100/docker.png" alt="Docker logo" class="logo" />
-    </div>
-    <p class="inter-small">Docker, AWS, Cloudflare, Hostinger, Coolify</p>
-    <h4 class="mt-4 mb-3" style="text-align: left;">TOOLS</h4>
-    <div class="logo-container mb-2">
-      <img src="pics/icons8-git-100.png" alt="Git logo" class="logo" />
-      <img src="pics/icons8-github-100.png" alt="GitHub logo" class="logo" />
-    </div>
-    <p class="inter-small">GitLab, GitHub, Claude Code, Codex, AI agent skills</p>
-  </div>
-
-  <div class="text-center" style="margin-top: 150px">
-    <div class="roboto-mono-small">EXPERIENCE &amp; PROJECTS</div>
-  </div>
-
-  <div class="container mt-5" style="margin-bottom: 20vh">
-    <div class="row g-4">
-      <div class="col-12">
-        <div style="border: 2px solid #e0e0e0; border-radius: 10px; padding: 30px;">
-          <div class="text-center mb-4">
-            <h3 class="inter" style="font-weight: 600;">Firefly Electric &amp; Lighting Corp</h3>
-            <p class="inter-small mt-2 mb-0">
-              <strong>Junior Software Engineer</strong> | Jul 2026 - Present
-            </p>
+    <section class="block" id="services">
+      <div class="container text-center">
+        <div class="roboto-mono-small head reveal">SERVICES OFFERS</div>
+        <div class="row g-4 justify-content-center">
+          <div class="col-12 col-md-6 col-lg-5">
+            <div class="service-card reveal">
+              <img src="pics/download.png" alt="" class="imgcard img-fluid" />
+              <h4>Full Stack Development</h4>
+              <p class="inter-small mb-0 mt-2">
+                Production-ready full stack applications with Laravel, ASP.NET Core, FastAPI, Vue, Next.js, Filament and
+                Tailwind, on PostgreSQL or MySQL, shipped with Docker and AWS.
+              </p>
+            </div>
           </div>
-          <p class="inter-small mb-2"><strong>Tech Stack:</strong> Laravel, Vue, Python, FastAPI, Claude Code, Codex</p>
-          <p class="inter-small mb-0">
-            Building internal company systems end to end, partnering with the Project Manager and senior engineers,
-            and working AI-native across the full development lifecycle.
-          </p>
-        </div>
-      </div>
-
-      <div class="col-12">
-        <div style="border: 2px solid #e0e0e0; border-radius: 10px; padding: 30px;">
-          <div class="text-center mb-4">
-            <img src="pics/epickmeup-logo-landscape-yellow.png" alt="EpickMeUp logo"
-              style="height: auto; max-height: 80px; width: auto; max-width: 100%; object-fit: contain" class="img-fluid" />
-            <p class="inter-small mt-2 mb-0">
-              <strong>Full-Stack Software Engineer</strong> | Jan 2025 - Nov 2025
-            </p>
-          </div>
-          <div class="mb-4 pb-4" style="border-bottom: 1px solid #e0e0e0">
-            <h4 class="mb-3"><b>ePickmeUp: Ride-Hailing and On-Demand Delivery</b></h4>
-            <p class="inter-small mb-2"><strong>Tech Stack:</strong> Laravel, Filament, Livewire, Flutter, PostgreSQL, PostGIS, Docker, AWS</p>
-            <p class="inter-small mb-0">Role-based ride-hailing and delivery platforms with real-time tracking, chat support and PayMongo payouts.</p>
-          </div>
-          <div class="mb-0">
-            <h4 class="mb-3"><b>ePickmeUp: Information Management System</b></h4>
-            <p class="inter-small mb-2"><strong>Tech Stack:</strong> Laravel, Filament, Livewire, PostgreSQL</p>
-            <p class="inter-small mb-0">An internal system for tracking TNVS applicant status and managing applications and data.</p>
+          <div class="col-12 col-md-6 col-lg-5">
+            <div class="service-card reveal" style="transition-delay: 80ms">
+              <img src="https://img.icons8.com/color/100/flutter.png" alt="" class="imgcard img-fluid"
+                onerror="this.style.display='none'" />
+              <h4>Mobile Development</h4>
+              <p class="inter-small mb-0 mt-2">
+                Production-ready mobile applications with Flutter and React Native (Expo) for Android and iOS.
+              </p>
+            </div>
           </div>
         </div>
       </div>
+    </section>
 
-      <div class="col-12">
-        <div style="border: 2px solid #e0e0e0; border-radius: 10px; padding: 30px;">
-          <div class="text-center mb-4">
-            <h3 class="inter" style="font-weight: 600;">Projects</h3>
+    <section class="block" id="skills" style="padding-top: 0">
+      <div class="container">
+        <div class="text-center roboto-mono-small head reveal">SKILLS</div>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 skill reveal">
+            <h4>MOBILE</h4>
+            <div class="logo-container">
+              <img src="https://img.icons8.com/color/100/flutter.png" alt="Flutter logo" class="logo"
+                onerror="this.style.display='none'" />
+            </div>
+            <p class="inter-small">Flutter, Bloc, MVVM, Retrofit, Dio, React Native (Expo)</p>
           </div>
-          <div class="mb-4 pb-4" style="border-bottom: 1px solid #e0e0e0">
-            <h4 class="mb-3"><b>DevOne: Open-Source Developer Workspace</b></h4>
-            <p class="inter-small mb-2"><strong>Tech Stack:</strong> Next.js, PostgreSQL, Redis, Docker Compose</p>
-            <p class="inter-small mb-0">A self-hosted workspace that brings a project's board, Git, databases, API client, docs and pipelines into one place. <a href="https://www.dev-one.site/">Visit the site</a></p>
+          <div class="col-12 col-md-6 skill reveal">
+            <h4>WEB</h4>
+            <div class="logo-container">
+              <img src="pics/Filament Laravel.png" alt="Filament logo" class="logo" style="width: 90px" />
+            </div>
+            <p class="inter-small">Vue, Next.js, TypeScript, Tailwind, TanStack, Filament, Livewire</p>
           </div>
-          <div class="mb-4 pb-4" style="border-bottom: 1px solid #e0e0e0">
-            <h4 class="mb-3"><b>Felco Platform</b></h4>
-            <p class="inter-small mb-2"><strong>Tech Stack:</strong> Laravel, Vue 3, FastAPI, MySQL, Keycloak, Docker</p>
-            <p class="inter-small mb-0">An internal platform unifying sales, finance, collections, logistics, marketing and admin, with a Python FastAPI backend.</p>
+          <div class="col-12 col-md-6 skill reveal">
+            <h4>BACKEND</h4>
+            <div class="logo-container">
+              <img src="https://img.icons8.com/fluency/100/laravel.png" alt="Laravel logo" class="logo"
+                onerror="this.style.display='none'" />
+            </div>
+            <p class="inter-small">Laravel, ASP.NET Core, Python, FastAPI</p>
           </div>
-          <div class="mb-4 pb-4" style="border-bottom: 1px solid #e0e0e0">
-            <h4 class="mb-3"><b>Silver Horizons: FELCO 25th Anniversary Site</b></h4>
-            <p class="inter-small mb-2"><strong>Tech Stack:</strong> Vue 3, Tailwind CSS, FastAPI, MySQL, Docker</p>
-            <p class="inter-small mb-0">The event site where employees sign in with Google to see their own event information.</p>
+          <div class="col-12 col-md-6 skill reveal">
+            <h4>DATABASES</h4>
+            <div class="logo-container">
+              <img src="pics/icons8-mysql-logo-100.png" alt="MySQL logo" class="logo" />
+              <img src="https://img.icons8.com/color/100/postgreesql.png" alt="PostgreSQL logo" class="logo"
+                onerror="this.style.display='none'" />
+            </div>
+            <p class="inter-small">PostgreSQL, PostGIS, MySQL</p>
           </div>
-          <div class="mb-0">
-            <h4 class="mb-3"><b>PharmaDepot: Pharmaceutical E-Commerce</b></h4>
-            <p class="inter-small mb-2"><strong>Tech Stack:</strong> Laravel, ReactJS, TypeScript, TanStack, Shadcn, PostgreSQL, AWS</p>
-            <p class="inter-small mb-0">A pharmaceutical e-commerce platform for online ordering and on-demand medicine delivery.</p>
+          <div class="col-12 col-md-6 skill reveal">
+            <h4>CLOUD</h4>
+            <div class="logo-container">
+              <img src="https://img.icons8.com/color/100/amazon-web-services.png" alt="AWS logo" class="logo"
+                onerror="this.style.display='none'" />
+              <img src="https://img.icons8.com/color/100/docker.png" alt="Docker logo" class="logo"
+                onerror="this.style.display='none'" />
+            </div>
+            <p class="inter-small">Docker, AWS, Cloudflare, Hostinger, Coolify</p>
+          </div>
+          <div class="col-12 col-md-6 skill reveal">
+            <h4>TOOLS</h4>
+            <div class="logo-container">
+              <img src="pics/icons8-git-100.png" alt="Git logo" class="logo" />
+              <img src="pics/icons8-github-100.png" alt="GitHub logo" class="logo" />
+            </div>
+            <p class="inter-small">GitLab, GitHub, Claude Code, Codex, AI agent skills</p>
           </div>
         </div>
       </div>
+    </section>
+
+    <section class="block" id="experience" style="padding-top: 0">
+      <div class="container">
+        <div class="text-center roboto-mono-small head reveal">EXPERIENCE &amp; PROJECTS</div>
+        <div class="row g-4">
+
+          <div class="col-12 reveal">
+            <div class="panel">
+              <div class="panel-head">
+                <h3>Firefly Electric &amp; Lighting Corp</h3>
+                <span class="when">Jul 2026 - Present</span>
+              </div>
+              <div class="item">
+                <h4>Junior Software Engineer</h4>
+                <p>Building internal company systems end to end, partnering with the Project Manager and senior
+                  engineers, and working AI-native across the full development lifecycle.</p>
+                <ul class="chips">
+                  <li>Laravel</li>
+                  <li>Vue</li>
+                  <li>Python</li>
+                  <li>FastAPI</li>
+                  <li>Claude Code</li>
+                  <li>Codex</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 reveal">
+            <div class="panel">
+              <div class="panel-head">
+                <img src="pics/epickmeup-logo-landscape-yellow.png" alt="ePickMeUp" loading="lazy" />
+                <span class="when">Jan 2025 - Nov 2025</span>
+              </div>
+              <div class="item">
+                <h4>Full-Stack Software Engineer</h4>
+                <p>Led end-to-end web development with Laravel and Filament, contributed to Flutter mobile development,
+                  and partnered with the CTO on architecture and sprint planning. Started as a Junior Full-Stack
+                  Trainee.</p>
+              </div>
+              <div class="item">
+                <h4>ePickMeUp: Ride-Hailing and On-Demand Delivery</h4>
+                <p>Role-based ride-hailing and delivery platforms with real-time tracking, chat support and PayMongo
+                  payouts.</p>
+                <ul class="chips">
+                  <li>Laravel</li>
+                  <li>Filament</li>
+                  <li>Livewire</li>
+                  <li>Flutter</li>
+                  <li>PostgreSQL</li>
+                  <li>PostGIS</li>
+                  <li>Docker</li>
+                  <li>AWS</li>
+                </ul>
+              </div>
+              <div class="item">
+                <h4>ePickMeUp: Information Management System</h4>
+                <p>An internal system for tracking TNVS applicant status and managing applications and data.</p>
+                <ul class="chips">
+                  <li>Laravel</li>
+                  <li>Filament</li>
+                  <li>Livewire</li>
+                  <li>PostgreSQL</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 reveal">
+            <div class="panel">
+              <div class="panel-head">
+                <h3>Projects</h3>
+              </div>
+              <div class="item">
+                <h4>DevOne: Open-Source Developer Workspace</h4>
+                <p>A self-hosted workspace that brings a project's board, Git, databases, API client, docs and
+                  pipelines into one place. <a href="https://www.dev-one.site/" rel="noopener">Visit the site</a> or
+                  <a href="https://github.com/imnotseanwtf/devone" rel="noopener">view the source</a>.</p>
+                <ul class="chips">
+                  <li>Next.js</li>
+                  <li>PostgreSQL</li>
+                  <li>Redis</li>
+                  <li>Docker Compose</li>
+                </ul>
+              </div>
+              <div class="item">
+                <h4>Felco Platform</h4>
+                <p>An internal platform unifying sales, finance, collections, logistics, marketing and admin, with a
+                  Python FastAPI backend.</p>
+                <ul class="chips">
+                  <li>Laravel</li>
+                  <li>Vue 3</li>
+                  <li>FastAPI</li>
+                  <li>MySQL</li>
+                  <li>Keycloak</li>
+                  <li>Docker</li>
+                </ul>
+              </div>
+              <div class="item">
+                <h4>Silver Horizons: FELCO 25th Anniversary Site</h4>
+                <p>The event site where employees sign in with Google to see their own event information.</p>
+                <ul class="chips">
+                  <li>Vue 3</li>
+                  <li>Tailwind CSS</li>
+                  <li>FastAPI</li>
+                  <li>MySQL</li>
+                  <li>Docker</li>
+                </ul>
+              </div>
+              <div class="item">
+                <h4>PharmaDepot: Pharmaceutical E-Commerce</h4>
+                <p>A pharmaceutical e-commerce platform for online ordering and on-demand medicine delivery.</p>
+                <ul class="chips">
+                  <li>Laravel</li>
+                  <li>ReactJS</li>
+                  <li>TypeScript</li>
+                  <li>TanStack</li>
+                  <li>Shadcn</li>
+                  <li>PostgreSQL</li>
+                  <li>AWS</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="block text-center" id="contact" style="padding-top: 0">
+      <div class="container">
+        <div class="roboto-mono-small head reveal">CONTACT</div>
+        <a class="mail reveal" href="mailto:seangulliverdoctora@gmail.com">seangulliverdoctora@gmail.com</a>
+        <p class="inter-small mt-3 reveal">Email is the fastest way to reach me.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container d-flex flex-wrap justify-content-between gap-2">
+      <span>Sean Gulliver P. Doctora</span>
+      <a href="https://github.com/imnotseanwtf" rel="noopener">github.com/imnotseanwtf</a>
     </div>
-  </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  <script>
+    (function () {
+      var items = document.querySelectorAll(".reveal");
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (reduce || !("IntersectionObserver" in window)) {
+        items.forEach(function (el) { el.classList.add("in"); });
+        return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.1, rootMargin: "0px 0px -5% 0px" });
+      items.forEach(function (el) { io.observe(el); });
+    })();
+  </script>
 </body>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
-  integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
 
 </html>

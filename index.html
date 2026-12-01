@@ -260,6 +260,10 @@
       color: var(--muted);
     }
 
+    .panel-head.has-logo h3 {
+      display: none;
+    }
+
     .panel-head img {
       height: auto;
       max-height: 56px;
@@ -573,6 +577,8 @@
           <div class="col-12 reveal">
             <div class="panel">
               <div class="panel-head">
+                <img src="pics/firefly-logo.png" alt="Firefly Electric &amp; Lighting Corp" loading="lazy"
+                  onload="this.parentElement.classList.add('has-logo')" onerror="this.remove()" />
                 <h3>Firefly Electric &amp; Lighting Corp</h3>
                 <span class="when">Jul 2026 - Present</span>
               </div>

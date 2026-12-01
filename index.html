@@ -359,6 +359,42 @@
       font-size: 14px;
     }
 
+    /* Smooth scrolling (Lenis) */
+    html.lenis,
+    html.lenis body {
+      height: auto;
+    }
+
+    .lenis.lenis-smooth {
+      scroll-behavior: auto !important;
+    }
+
+    .lenis:not(.lenis-autoToggle).lenis-stopped {
+      overflow: clip;
+    }
+
+    /* Slow word-by-word text reveal */
+    .w {
+      display: inline-block;
+      overflow: hidden;
+      vertical-align: top;
+      padding-bottom: 0.14em;
+      margin-bottom: -0.14em;
+    }
+
+    .w>span {
+      display: inline-block;
+      transform: translateY(110%);
+      opacity: 0;
+      transition: transform 1s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.9s ease;
+      transition-delay: calc(var(--i) * 55ms);
+    }
+
+    .split-in .w>span {
+      transform: none;
+      opacity: 1;
+    }
+
     /* Reveal on scroll (skipped when reduced motion is on) */
     @media (prefers-reduced-motion: no-preference) {
       .js .reveal {
@@ -370,6 +406,18 @@
       .js .reveal.in {
         opacity: 1;
         transform: none;
+      }
+    }
+
+    /* Keep the cards' own hover transitions alongside the reveal fade */
+    @media (prefers-reduced-motion: no-preference) {
+      .js .service-card.reveal {
+        transition: opacity 0.6s ease, transform 0.6s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+      }
+
+      .js .service-card.reveal.in:hover {
+        transform: translateY(-4px);
+        transition-delay: 0ms;
       }
     }
 
@@ -457,17 +505,17 @@
       <div class="container">
         <div class="row align-items-center g-4">
           <div class="col-12 col-md-6">
-            <div class="playwrite-de-grund-title reveal">Hey! .......</div>
-            <div class="roboto-mono mt-3 reveal">
+            <div class="playwrite-de-grund-title" data-split>Hey! .......</div>
+            <div class="roboto-mono mt-3" data-split>
               I am Sean <br />
               Gulliver Doctora
             </div>
-            <p class="inter mt-3 reveal">an AI-Native Full-Stack Engineer</p>
-            <p class="inter-small reveal">
+            <p class="inter mt-3" data-split>an AI-Native Full-Stack Engineer</p>
+            <p class="inter-small" data-split>
               I build web and mobile applications with Laravel, ASP.NET Core, FastAPI, Vue and Flutter, using AI across
               the whole development workflow.
             </p>
-            <a class="button-89 mt-2 reveal" href="Sean-Gulliver-Doctora.pdf">Get CV</a>
+            <div class="reveal"><a class="button-89 mt-2" href="Sean-Gulliver-Doctora.pdf">Get CV</a></div>
           </div>
           <div class="col-12 col-md-6 text-center">
             <img src="pics/hapi.jpg" alt="Hand-drawn character typing on a laptop" class="hapi img-fluid reveal" />
@@ -484,16 +532,16 @@
               style="max-width: 340px" loading="lazy" />
           </div>
           <div class="col-12 col-md-7">
-            <div class="roboto-mono-small reveal">Let Me <br />Introduce <br />Myself</div>
-            <p class="inter-small mt-4 reveal">
+            <div class="roboto-mono-small" data-split>Let Me <br />Introduce <br />Myself</div>
+            <p class="inter-small mt-4" data-split>
               My name is Sean Gulliver Doctora. I am a Full-Stack Engineer who uses AI across the whole development
               workflow, from coding and debugging to code review and delivery.
             </p>
-            <p class="inter-small reveal">
+            <p class="inter-small" data-split>
               I work with Claude Code, Codex and agent skills to ship quickly, and I take ownership of complex features
               in fast-paced teams.
             </p>
-            <p class="inter-small reveal mb-0">
+            <p class="inter-small mb-0" data-split>
               <strong>Education:</strong> BS in Information Technology, Saint Vincent College of Cabuyao, 2022 - 2026.
             </p>
           </div>
@@ -503,7 +551,7 @@
 
     <section class="block" id="services">
       <div class="container text-center">
-        <div class="roboto-mono-small head reveal">SERVICES</div>
+        <div class="roboto-mono-small head" data-split>SERVICES</div>
         <div class="row g-4 justify-content-center">
           <div class="col-12 col-lg-6">
             <div class="service-card reveal">
@@ -543,7 +591,7 @@
 
     <section class="block" id="skills" style="padding-top: 0">
       <div class="container">
-        <div class="text-center roboto-mono-small head reveal">SKILLS</div>
+        <div class="text-center roboto-mono-small head" data-split>SKILLS</div>
         <div class="row g-4">
           <div class="col-12 col-md-6 skill reveal"><div class="skill-box">
             <h4>MOBILE</h4>
@@ -617,7 +665,7 @@
 
     <section class="block" id="experience" style="padding-top: 0">
       <div class="container">
-        <div class="text-center roboto-mono-small head reveal">EXPERIENCE &amp; PROJECTS</div>
+        <div class="text-center roboto-mono-small head" data-split>EXPERIENCE &amp; PROJECTS</div>
         <div class="row g-4">
 
           <div class="col-12 reveal">
@@ -747,9 +795,9 @@
 
     <section class="block text-center" id="contact" style="padding-top: 0">
       <div class="container">
-        <div class="roboto-mono-small head reveal">CONTACT</div>
+        <div class="roboto-mono-small head" data-split>CONTACT</div>
         <a class="mail reveal" href="mailto:seangulliverdoctora@gmail.com">seangulliverdoctora@gmail.com</a>
-        <p class="inter-small mt-3 reveal">Email is the fastest way to reach me.</p>
+        <p class="inter-small mt-3" data-split>Email is the fastest way to reach me.</p>
       </div>
     </section>
   </main>
@@ -763,20 +811,72 @@
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  <script src="js/lenis.min.js"></script>
   <script>
     (function () {
-      var items = document.querySelectorAll(".reveal");
       var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var root = document.documentElement;
+
+      /* 1. Smooth scrolling */
+      if (!reduce && window.Lenis) {
+        var lenis = new Lenis({ lerp: 0.085, wheelMultiplier: 0.9 });
+        function raf(t) { lenis.raf(t); requestAnimationFrame(raf); }
+        requestAnimationFrame(raf);
+        document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+          a.addEventListener("click", function (e) {
+            var id = a.getAttribute("href");
+            var target = id.length > 1 ? document.querySelector(id) : null;
+            if (id === "#top") { e.preventDefault(); lenis.scrollTo(0); }
+            else if (target) { e.preventDefault(); lenis.scrollTo(target); }
+          });
+        });
+      }
+
+      /* 2. Slow word-by-word text reveal */
+      function splitWords(el) {
+        var i = 0;
+        (function walk(node) {
+          Array.prototype.slice.call(node.childNodes).forEach(function (child) {
+            if (child.nodeType === 3) {
+              var parts = child.textContent.split(/(\s+)/);
+              var frag = document.createDocumentFragment();
+              parts.forEach(function (p) {
+                if (!p) return;
+                if (/^\s+$/.test(p)) { frag.appendChild(document.createTextNode(" ")); return; }
+                var w = document.createElement("span");
+                w.className = "w";
+                var inner = document.createElement("span");
+                inner.textContent = p;
+                inner.style.setProperty("--i", i++);
+                w.appendChild(inner);
+                frag.appendChild(w);
+              });
+              node.replaceChild(frag, child);
+            } else if (child.nodeType === 1 && child.tagName !== "BR") {
+              walk(child);
+            }
+          });
+        })(el);
+      }
+
+      var texts = document.querySelectorAll("[data-split]");
+      var items = document.querySelectorAll(".reveal");
       if (reduce || !("IntersectionObserver" in window)) {
         items.forEach(function (el) { el.classList.add("in"); });
         return;
       }
+      texts.forEach(splitWords);
+
+      /* 3. Reveal both kinds as they scroll into view */
       var io = new IntersectionObserver(function (entries) {
         entries.forEach(function (e) {
-          if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+          if (!e.isIntersecting) return;
+          e.target.classList.add(e.target.hasAttribute("data-split") ? "split-in" : "in");
+          io.unobserve(e.target);
         });
-      }, { threshold: 0.1, rootMargin: "0px 0px -5% 0px" });
+      }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
       items.forEach(function (el) { io.observe(el); });
+      texts.forEach(function (el) { io.observe(el); });
     })();
   </script>
 </body>

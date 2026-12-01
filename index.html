@@ -4,388 +4,807 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous" />
-  <title>Sean Gulliver Doctora</title>
+  <title>Sean Gulliver Doctora | Full-Stack Engineer</title>
+  <meta name="description"
+    content="Sean Gulliver P. Doctora is a full-stack engineer building web and mobile products with Laravel, Vue, FastAPI and Flutter, using AI across the whole workflow." />
+  <meta name="color-scheme" content="dark light" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Playwrite+DE+Grund:wght@100..400&family=Playwrite+NG+Modern:wght@100..400&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap"
     rel="stylesheet" />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Playwrite+DE+Grund:wght@100..400&family=Playwrite+NG+Modern:wght@100..400&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
-    rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet" />
-</head>
-<style>
-  .playwrite-de-grund-title {
-    font-family: "Playwrite DE Grund", cursive;
-    font-optical-sizing: auto;
-    font-weight: 400;
-    font-style: normal;
-    font-size: 30px;
-  }
-
-  .roboto-mono {
-    font-family: "Roboto Mono", monospace;
-    font-optical-sizing: auto;
-    font-weight: 400;
-    font-style: normal;
-    font-size: 60px;
-  }
-
-  .roboto-mono-small {
-    font-family: "Roboto Mono", monospace;
-    font-optical-sizing: auto;
-    font-weight: 400;
-    font-style: normal;
-    font-size: 40px;
-  }
-
-  .hapi {
-    max-width: 100%;
-    height: auto;
-  }
-
-  .book {
-    max-width: 100%;
-    height: auto;
-  }
-
-  .inter {
-    font-family: "Inter", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 400;
-    font-style: normal;
-    font-variation-settings: "slnt" 0;
-    font-size: 30px;
-  }
-
-  .inter-small {
-    font-family: "Inter", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 400;
-    font-style: normal;
-    font-variation-settings: "slnt" 0;
-    font-size: 18px;
-  }
-
-  .button-89 {
-    --b: 3px;
-    --s: 0.5em;
-    --color: #373b44;
-
-    padding: calc(0.5em + var(--s)) calc(0.9em + var(--s));
-    color: var(--color);
-    --_p: var(--s);
-    background: conic-gradient(from 90deg at var(--b) var(--b),
-        #0000 90deg,
-        var(--color) 0) var(--_p) var(--_p) / calc(100% - var(--b) - 2 * var(--_p)) calc(100% - var(--b) - 2 * var(--_p));
-    transition: 0.3s linear, color 0s, background-color 0s;
-    outline: var(--b) solid #0000;
-    outline-offset: 0.6em;
-    font-size: 16px;
-
-    border: 0;
-
-    user-select: none;
-    -webkit-user-select: none;
-    touch-action: manipulation;
-    display: inline-block;
-    text-decoration: none;
-  }
-
-  .button-89:hover,
-  .button-89:focus-visible {
-    --_p: 0px;
-    outline-color: var(--color);
-    outline-offset: 0.05em;
-  }
-
-  .button-89:active {
-    background: var(--color);
-    color: #fff;
-  }
-
-  .service {
-    min-height: 70vh;
-    padding: 40px 0;
-  }
-
-  .card {
-    height: 500px;
-    width: 100%;
-    max-width: 300px;
-    border-radius: 10px;
-    overflow: hidden;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    transition: box-shadow 0.3s ease;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    margin: 0 auto;
-    text-align: center;
-  }
-
-  .imgcard {
-    margin-bottom: 40px;
-    max-width: 120px;
-    height: auto;
-  }
-
-  .card:hover {
-    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
-  }
-
-  .logo-container {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: start;
-    align-items: center;
-  }
-
-  .logo {
-    width: 70px;
-    height: 70px;
-    margin: 10px;
-    object-fit: contain;
-  }
-
-  .project-item {
-    padding: 20px 0;
-  }
-
-  .project-item h4 {
-    font-family: "Inter", sans-serif;
-    font-weight: 600;
-  }
-
-  @media (max-width: 768px) {
-    .roboto-mono {
-      font-size: 40px;
+  <script>document.documentElement.classList.add("js");</script>
+  <style>
+    /* Tokens. One accent, one radius scale (12px), one theme at a time (follows the system). */
+    :root {
+      --bg: #0f1113;
+      --surface: #16181b;
+      --surface-2: #1c1f23;
+      --line: #2a2e33;
+      --text: #eceef0;
+      --muted: #9aa1a9;
+      --accent: #5fd3a0;
+      --accent-ink: #06140d;
+      --glow: rgba(95, 211, 160, 0.10);
+      --radius: 12px;
+      --max: 1200px;
+      --nav-h: 64px;
+      --font: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --mono: "Geist Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+      --doodle-filter: invert(1);
+      --doodle-blend: screen;
     }
 
-    .roboto-mono-small {
-      font-size: 30px;
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f3f4f5;
+        --surface: #ffffff;
+        --surface-2: #eceef0;
+        --line: #dcdfe3;
+        --text: #14171a;
+        --muted: #5b636b;
+        --accent: #0c7a54;
+        --accent-ink: #ffffff;
+        --glow: rgba(12, 122, 84, 0.08);
+        --doodle-filter: none;
+        --doodle-blend: multiply;
+      }
     }
 
-    .inter {
-      font-size: 24px;
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
     }
 
-    .inter-small {
-      font-size: 16px;
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--nav-h) + 16px);
+      -webkit-text-size-adjust: 100%;
     }
 
-    .container {
-      padding-left: 15px;
-      padding-right: 15px;
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 1rem;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
     }
 
-    .card {
+    img {
+      max-width: 100%;
       height: auto;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 6px;
+    }
+
+    .wrap {
       width: 100%;
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 24px;
     }
 
-    .project-item .d-flex {
+    /* Navigation: one line, 64px */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      height: var(--nav-h);
+      background: color-mix(in srgb, var(--bg) 82%, transparent);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav .wrap {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .nav ul {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav ul a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.9375rem;
+      transition: color 0.2s ease;
+    }
+
+    .nav ul a:hover {
+      color: var(--text);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 24px;
+      border-radius: var(--radius);
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 600;
+      font-size: 1rem;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px -10px var(--accent);
+    }
+
+    .btn:active {
+      transform: translateY(0) scale(0.98);
+    }
+
+    /* Hero: split layout, fits the first viewport */
+    .hero {
+      min-height: calc(100dvh - var(--nav-h));
+      display: flex;
+      align-items: center;
+      padding: 48px 0 64px;
+    }
+
+    .hero .wrap {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    h1 {
+      font-size: clamp(2.5rem, 6.2vw, 4.75rem);
+      line-height: 1.02;
+      letter-spacing: -0.04em;
+      font-weight: 600;
+      margin: 0;
+      text-wrap: balance;
+    }
+
+    h1 em {
+      font-style: normal;
+      color: var(--accent);
+    }
+
+    .hero p {
+      max-width: 46ch;
+      margin: 24px 0 32px;
+      color: var(--muted);
+      font-size: clamp(1.0625rem, 1.6vw, 1.25rem);
+      line-height: 1.55;
+    }
+
+    .doodle {
+      width: 100%;
+      max-width: 460px;
+      justify-self: end;
+      border-radius: var(--radius);
+      filter: var(--doodle-filter);
+      mix-blend-mode: var(--doodle-blend);
+    }
+
+    /* Sections */
+    section {
+      padding: clamp(64px, 10vw, 128px) 0;
+    }
+
+    h2 {
+      font-size: clamp(1.875rem, 4vw, 3rem);
+      letter-spacing: -0.03em;
+      line-height: 1.08;
+      font-weight: 600;
+      margin: 0 0 40px;
+      max-width: 18ch;
+      text-wrap: balance;
+    }
+
+    /* Projects: bento with exactly five cells */
+    .bento {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 16px;
+    }
+
+    .tile {
+      position: relative;
+      display: flex;
       flex-direction: column;
-      align-items: flex-start !important;
+      justify-content: space-between;
+      gap: 32px;
+      min-height: 260px;
+      padding: 28px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease;
     }
 
-    .project-item .d-flex img {
-      margin-bottom: 15px;
-      margin-right: 0 !important;
+    .tile:hover {
+      transform: translateY(-4px);
+      border-color: color-mix(in srgb, var(--accent) 55%, var(--line));
     }
-  }
-</style>
+
+    .tile h3 {
+      margin: 0 0 10px;
+      font-size: 1.375rem;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      font-weight: 600;
+    }
+
+    .tile p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 58ch;
+    }
+
+    .stack {
+      font-family: var(--mono);
+      font-size: 0.8125rem;
+      color: var(--muted);
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .t-devone {
+      grid-column: span 4;
+      background:
+        radial-gradient(120% 140% at 100% 0%, var(--glow), transparent 60%),
+        var(--surface);
+    }
+
+    .t-devone h3 {
+      font-size: clamp(1.75rem, 3vw, 2.5rem);
+      letter-spacing: -0.03em;
+    }
+
+    .t-felco {
+      grid-column: span 2;
+      background: linear-gradient(160deg, var(--surface-2), var(--surface));
+    }
+
+    .t-epick,
+    .t-pharma,
+    .t-silver {
+      grid-column: span 2;
+    }
+
+    .t-epick .logo {
+      height: 26px;
+      width: auto;
+      margin-bottom: 18px;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 24px;
+      margin-top: 20px;
+    }
+
+    .links a {
+      color: var(--accent);
+      font-weight: 500;
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.2s ease;
+    }
+
+    .links a:hover {
+      border-bottom-color: var(--accent);
+    }
+
+    /* Experience: dated rows */
+    .rows {
+      border-top: 1px solid var(--line);
+    }
+
+    .row {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 24px 48px;
+      padding: 36px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .row .when {
+      font-family: var(--mono);
+      font-size: 0.875rem;
+      color: var(--muted);
+      padding-top: 6px;
+    }
+
+    .row h3 {
+      margin: 0;
+      font-size: 1.375rem;
+      letter-spacing: -0.02em;
+      font-weight: 600;
+    }
+
+    .row .co {
+      margin: 4px 0 16px;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .row ul {
+      margin: 0;
+      padding-left: 1.1em;
+      color: var(--muted);
+      max-width: 68ch;
+    }
+
+    .row li+li {
+      margin-top: 8px;
+    }
+
+    /* Skills: grouped columns */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px 48px;
+    }
+
+    .skills h3 {
+      margin: 0 0 12px;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .skills p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.8;
+    }
+
+    /* About */
+    .about {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .about p {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 1.125rem;
+      max-width: 52ch;
+    }
+
+    .edu {
+      padding: 28px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+    }
+
+    .edu strong {
+      display: block;
+      font-size: 1.0625rem;
+      letter-spacing: -0.01em;
+      line-height: 1.35;
+    }
+
+    .edu span {
+      display: block;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    .edu .when {
+      font-family: var(--mono);
+      font-size: 0.875rem;
+      margin-top: 16px;
+    }
+
+    /* Contact */
+    .contact {
+      border-top: 1px solid var(--line);
+    }
+
+    .mail {
+      display: inline-block;
+      font-size: clamp(1.5rem, 5.4vw, 4rem);
+      letter-spacing: -0.04em;
+      font-weight: 600;
+      line-height: 1.1;
+      text-decoration: none;
+      word-break: break-word;
+      border-bottom: 2px solid var(--accent);
+      transition: color 0.2s ease;
+    }
+
+    .mail:hover {
+      color: var(--accent);
+    }
+
+    .contact p {
+      color: var(--muted);
+      margin: 20px 0 0;
+    }
+
+    footer {
+      padding: 32px 0 48px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+
+    footer .wrap {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px 24px;
+    }
+
+    /* Motion: reveal on enter, only when JS is on and motion is allowed */
+    @media (prefers-reduced-motion: no-preference) {
+      .js .reveal {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+        transition-delay: var(--d, 0ms);
+      }
+
+      .js .reveal.in {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .tile,
+      .btn {
+        transition: none;
+      }
+    }
+
+    /* Tablet */
+    @media (max-width: 1024px) {
+
+      .t-devone {
+        grid-column: span 6;
+      }
+
+      .t-felco,
+      .t-epick,
+      .t-pharma,
+      .t-silver {
+        grid-column: span 3;
+      }
+
+      .t-silver {
+        grid-column: span 6;
+      }
+
+      .skills {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* Mobile: everything collapses to a single column */
+    @media (max-width: 768px) {
+      .wrap {
+        padding: 0 16px;
+      }
+
+      .nav ul {
+        gap: 16px;
+      }
+
+      .nav ul a {
+        font-size: 0.875rem;
+      }
+
+      .hero {
+        min-height: 0;
+        padding: 32px 0 48px;
+      }
+
+      .hero .wrap {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .doodle {
+        order: -1;
+        max-width: 240px;
+        justify-self: start;
+      }
+
+      .btn {
+        width: 100%;
+      }
+
+      .bento {
+        grid-template-columns: 1fr;
+      }
+
+      .t-devone,
+      .t-felco,
+      .t-epick,
+      .t-pharma,
+      .t-silver {
+        grid-column: auto;
+      }
+
+      .tile {
+        min-height: 0;
+        padding: 22px;
+      }
+
+      .row {
+        grid-template-columns: 1fr;
+        gap: 4px;
+        padding: 28px 0;
+      }
+
+      .row .when {
+        padding-top: 0;
+      }
+
+      .skills {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .about {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      h2 {
+        margin-bottom: 28px;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .nav ul li:nth-child(2) {
+        display: none;
+      }
+    }
+  </style>
+</head>
 
 <body>
-  <div class="container">
-    <div class="row">
-      <div class="col-12 col-md-6">
-        <div class="container" style="margin-top: 200px">
-          <div class="playwrite-de-grund-title">Hey! .......</div>
-          <br />
-          <div class="roboto-mono">
-            I am Sean <br />
-            Gulliver Doctora
-          </div>
-          <p class="inter">a Full Stack Developer</p>
-          <form action="https://imnotseanwtf.github.io/imnotsean/Sean-Gulliver-Doctora.pdf" method="get">
-            <button class="button-89 mt-2" type="submit">Get CV</button>
-          </form>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="#top">Sean Doctora</a>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div class="wrap">
+        <div>
+          <h1 class="reveal">Full-stack engineer who <em>builds with AI.</em></h1>
+          <p class="reveal" style="--d: 80ms">I build web and mobile products with Laravel, Vue, FastAPI and Flutter, using AI across the whole workflow.</p>
+          <a class="btn reveal" style="--d: 160ms" href="Sean-Gulliver-Doctora.pdf">Download CV</a>
+        </div>
+        <img class="doodle reveal" style="--d: 120ms" src="pics/hapi.jpg" width="750" height="750"
+          alt="Hand-drawn character typing on a laptop" />
+      </div>
+    </div>
+
+    <section id="work">
+      <div class="wrap">
+        <h2 class="reveal">Projects</h2>
+        <div class="bento">
+          <article class="tile t-devone reveal">
+            <div>
+              <h3>DevOne</h3>
+              <p>An open-source, self-hosted workspace that brings a project's board, Git, databases, API client, docs
+                and pipelines into one place. Created and maintained by me.</p>
+              <div class="links">
+                <a href="https://www.dev-one.site/" rel="noopener">Visit the site</a>
+                <a href="https://github.com/imnotseanwtf/devone" rel="noopener">View the source</a>
+              </div>
+            </div>
+            <p class="stack">Next.js, PostgreSQL, Redis, Docker Compose</p>
+          </article>
+
+          <article class="tile t-felco reveal" style="--d: 60ms">
+            <div>
+              <h3>Felco Platform</h3>
+              <p>An internal platform unifying sales, finance, collections, logistics, marketing and admin, with a
+                Python FastAPI backend.</p>
+            </div>
+            <p class="stack">Laravel, Vue 3, FastAPI, MySQL, Keycloak, Docker</p>
+          </article>
+
+          <article class="tile t-epick reveal">
+            <div>
+              <img class="logo" src="pics/epickmeup-logo-landscape-yellow.png" width="5252" height="1080"
+                alt="ePickMeUp" loading="lazy" />
+              <h3>ePickMeUp Platform</h3>
+              <p>Role-based ride-hailing and delivery platforms with real-time tracking, chat support, PayMongo payouts
+                and a TNVS applicant system.</p>
+            </div>
+            <p class="stack">Laravel, Filament, Livewire, Flutter, PostgreSQL, PostGIS, AWS</p>
+          </article>
+
+          <article class="tile t-pharma reveal" style="--d: 60ms">
+            <div>
+              <h3>PharmaDepot</h3>
+              <p>A pharmaceutical e-commerce platform for online ordering and on-demand medicine delivery.</p>
+            </div>
+            <p class="stack">Laravel, ReactJS, TypeScript, TanStack, Shadcn, PostgreSQL, AWS</p>
+          </article>
+
+          <article class="tile t-silver reveal" style="--d: 120ms">
+            <div>
+              <h3>Silver Horizons</h3>
+              <p>The event site for FELCO's 25th anniversary, where employees sign in with Google to see their own
+                event information.</p>
+            </div>
+            <p class="stack">Vue 3, Tailwind CSS, FastAPI, MySQL, Docker</p>
+          </article>
         </div>
       </div>
-      <div class="col-12 col-md-6">
-        <img src="pics/hapi.jpg" alt="" srcset="" class="mt-5 hapi img-fluid" />
-      </div>
-    </div>
-  </div>
+    </section>
 
-  <div class="container" style="margin-top: 200px">
-    <div class="row">
-      <div class="col-12 col-md-6">
-        <img src="pics/book.jpg" alt="" class="book img-fluid" />
-      </div>
-      <div class="col-12 col-md-6">
-        <div class="roboto-mono-small">
-          Let Me <br />Introduce <br />Myself
-        </div>
-        <p class="inter-small mt-5">
-          My name is Sean Gulliver Doctora. I am 20 years old and <br />
-          a Full Stack Developer.
-        </p>
-        <p class="inter-small mt-4">
-          I utilize hot, production-ready tools and possess extensive <br />
-          experience in building robust, beautiful, and fully-functioning
-          <br />
-          web and mobile applications that adhere to <br />
-          industry standards, best practices, and modern development trends.
-        </p>
-        <form action="https://imnotseanwtf.github.io/imnotsean/Sean-Gulliver-Doctora.pdf" method="get">
-          <button class="button-89 mt-2" type="submit">Download CV</button>
-        </form>
-      </div>
-    </div>
-  </div>
-  <div class="text-center" style="margin-top: 200px">
-    <div class="roboto-mono-small">SERVICES OFFERS</div>
-    <div class="container service">
-      <div class="row justify-content-center align-items-center g-4">
-        <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center">
-          <div class="card">
-            <img src="pics/download.png" alt="" class="imgcard img-fluid" />
-            <h4>Full Stack Development</h4>
-            <p class="m-3 inter-small">
-              I Build and Publish <br />
-              production-ready Full Stack <br />
-              Application with Laravel, <br />
-              Filament, HTML5, CSS3, <br />
-              JavaScript, jQuery, Bootstrap, <br />
-              MySQL, PostgreSQL, <br />
-              RESTful APIs, WebSockets, <br />
-              Docker, and AWS
-            </p>
-          </div>
-        </div>
-        <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center">
-          <div class="card">
-            <img src="https://img.icons8.com/color/100/flutter.png" alt="" class="imgcard img-fluid" />
-            <h4>Mobile Development</h4>
-            <p class="m-3 inter-small">
-              I Build and Publish <br />
-              production-ready Mobile <br />
-              Application with Flutter
-            </p>
-          </div>
+    <section id="experience">
+      <div class="wrap">
+        <h2 class="reveal">Experience</h2>
+        <div class="rows">
+          <article class="row reveal">
+            <div class="when">Jul 2026 - Present</div>
+            <div>
+              <h3>Junior Software Engineer</h3>
+              <p class="co">Firefly Electric &amp; Lighting Corp</p>
+              <ul>
+                <li>Build internal company systems end to end with Laravel, Vue, Python and FastAPI, partnering with
+                  the Project Manager and senior engineers to plan, scope and deliver projects.</li>
+                <li>Work AI-native across the full lifecycle, from implementation and debugging to refactoring and code
+                  review, using Claude Code, Codex and agent skills.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="row reveal">
+            <div class="when">Jan 2025 - Nov 2025</div>
+            <div>
+              <h3>Full-Stack Software Engineer</h3>
+              <p class="co">ePickMeUp Inc</p>
+              <ul>
+                <li>Led end-to-end web development with Laravel and Filament, from design to production deployment, and
+                  contributed to Flutter mobile development.</li>
+                <li>Drove code quality through code reviews and SQL optimization, and operated production
+                  infrastructure on NGINX, Supervisor, PostgreSQL and PostGIS.</li>
+                <li>Partnered with the CTO on system architecture and sprint planning. Started as a Junior Full-Stack
+                  Trainee.</li>
+              </ul>
+            </div>
+          </article>
         </div>
       </div>
-    </div>
-  </div>
+    </section>
 
-  <div class="text-center" style="margin-top: 80px">
-    <div class="roboto-mono-small">SKILLS</div>
-  </div>
-  <div class="container mt-5">
-    <h4 class="mb-3" style="text-align: left;">FRONTEND</h4>
-    <div class="logo-container mb-3">
-      <img src="pics/icons8-html-logo-100.png" alt="HTML5 logo" class="logo" />
-      <img src="pics/icons8-css3-100.png" alt="CSS3 logo" class="logo" />
-      <img src="pics/icons8-javascript-100.png" alt="JavaScript logo" class="logo" />
-      <img src="pics/icons8-jquery-100.png" alt="jQuery logo" class="logo" />
-      <img src="pics/icons8-bootstrap-100.png" alt="Bootstrap logo" class="logo" />
-      <img src="pics/Filament Laravel.png" alt="Filament logo" class="logo" style="width: 120px; height: 80px;" />
-    </div>
-    <h4 class="mt-4 mb-3" style="text-align: left;">BACKEND</h4>
-    <div class="logo-container mb-3">
-      <img src="pics/icons8-php-logo-100.png" alt="PHP logo" class="logo" />
-      <img src="pics/icons8-node-js-96.png" alt="Node.js logo" class="logo" />
-      <img src="https://img.icons8.com/fluency/100/laravel.png" alt="Laravel logo" class="logo" />
-    </div>
-    <h4 class="mt-4 mb-3" style="text-align: left;">DATABASE</h4>
-    <div class="logo-container mb-3">
-      <img src="pics/icons8-mysql-logo-100.png" alt="MySQL logo" class="logo" />
-      <img src="https://img.icons8.com/color/100/postgreesql.png" alt="PostgreSQL logo" class="logo" />
-    </div>
-    <h4 class="mt-4 mb-3" style="text-align: left;">DEVOPS</h4>
-    <div class="logo-container mb-3">
-      <img src="https://img.icons8.com/color/100/amazon-web-services.png" alt="AWS logo" class="logo" />
-      <img src="https://img.icons8.com/color/100/docker.png" alt="Docker logo" class="logo" />
-    </div>
-    <h4 class="mt-4 mb-3" style="text-align: left;">MOBILE</h4>
-    <div class="logo-container mb-3">
-      <img src="https://img.icons8.com/color/100/flutter.png" alt="Flutter logo" class="logo" />
-    </div>
-    <h4 class="mt-4 mb-3" style="text-align: left;">VERSION CONTROL</h4>
-    <div class="logo-container mb-3">
-      <img src="pics/icons8-git-100.png" alt="Git logo" class="logo" />
-      <img src="pics/icons8-github-100.png" alt="GitHub logo" class="logo" />
-    </div>
-  </div>
-
-  <div class="text-center" style="margin-top: 150px">
-    <div class="roboto-mono-small">PROFESSIONAL EXPERIENCE / PROJECT</div>
-  </div>
-
-  <div class="container mt-5" style="margin-bottom: 20vh">
-    <div class="row">
-      <div class="col-12">
-        <div style="border: 2px solid #e0e0e0; border-radius: 10px; padding: 30px;">
-          <div class="text-center mb-4">
-            <img src="pics/epickmeup-logo-landscape-yellow.png" alt="EpickMeUp logo"
-              style="height: 80px; width: auto; object-fit: contain" class="img-fluid" />
-            <p class="inter-small mt-2 mb-0">
-              <strong>Period:</strong> Apr. 2025 - Nov 2025
-            </p>
+    <section id="skills">
+      <div class="wrap">
+        <h2 class="reveal">Skills</h2>
+        <div class="skills">
+          <div class="reveal">
+            <h3>Mobile</h3>
+            <p>Flutter, Bloc, MVVM, Retrofit, Dio, React Native (Expo)</p>
           </div>
-
-          <div class="mb-4 pb-4" style="border-bottom: 1px solid #e0e0e0">
-            <h4 class="mb-3"><b>ePickmeUp: On-Demand Delivery Web</b></h4>
-            <p class="inter-small mb-2">
-              <strong>Tech Stack:</strong> Docker, Filament, Laravel, Tailwind, Livewire, HTML5, CSS3
-            </p>
-            <p class="inter-small mb-0">
-              An on-demand delivery web application for people who need items delivered.
-            </p>
+          <div class="reveal" style="--d: 60ms">
+            <h3>Web</h3>
+            <p>Vue, NextJS, TypeScript, Tailwind, TanStack, Filament, Livewire</p>
           </div>
-
-          <div class="mb-4 pb-4" style="border-bottom: 1px solid #e0e0e0">
-            <h4 class="mb-3"><b>ePickmeUp: Ride-Hailing Web</b></h4>
-            <p class="inter-small mb-2">
-              <strong>Tech Stack:</strong> Docker, Laravel, Bootstrap, HTML5, CSS3
-            </p>
-            <p class="inter-small mb-0">
-              A ride-hailing web application for people who need a ride.
-            </p>
+          <div class="reveal" style="--d: 120ms">
+            <h3>Backend</h3>
+            <p>Laravel, ASP.NET Core, Python, FastAPI</p>
           </div>
-
-          <div class="mb-4 pb-4" style="border-bottom: 1px solid #e0e0e0">
-            <h4 class="mb-3"><b>ePickmeUp: Ride-Hailing Driver App</b></h4>
-            <p class="inter-small mb-2">
-              <strong>Tech Stack:</strong> Flutter
-            </p>
-            <p class="inter-small mb-0">
-              A mobile application for drivers to manage ride requests and deliveries.
-            </p>
+          <div class="reveal">
+            <h3>Databases</h3>
+            <p>PostgreSQL, PostGIS, MySQL</p>
           </div>
-
-          <div class="mb-0">
-            <h4 class="mb-3"><b>ePickmeUp: Information Management System</b></h4>
-            <p class="inter-small mb-2">
-              <strong>Tech Stack:</strong> Docker, Filament, Laravel
-            </p>
-            <p class="inter-small mb-0">
-              An information management system for managing applications and data.
-            </p>
+          <div class="reveal" style="--d: 60ms">
+            <h3>Cloud</h3>
+            <p>Docker, AWS, Cloudflare, Hostinger, Coolify</p>
+          </div>
+          <div class="reveal" style="--d: 120ms">
+            <h3>Tools</h3>
+            <p>GitLab, GitHub, Claude Code, Codex, AI agent skills</p>
           </div>
         </div>
       </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about">
+        <div class="reveal">
+          <h2>I ship products and use AI to ship them faster.</h2>
+          <p>I use AI across the entire development workflow, from coding and debugging to code review and delivery, and
+            I take ownership of complex features in fast-paced teams.</p>
+        </div>
+        <div class="edu reveal" style="--d: 80ms">
+          <strong>Bachelor of Science in Information Technology</strong>
+          <span>Saint Vincent College of Cabuyao</span>
+          <span class="when">2022 - 2026</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <h2 class="reveal">Contact</h2>
+        <a class="mail reveal" href="mailto:seangulliverdoctora@gmail.com">seangulliverdoctora@gmail.com</a>
+        <p class="reveal">Email is the fastest way to reach me.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Sean Gulliver P. Doctora</span>
+      <a href="https://github.com/imnotseanwtf" rel="noopener">github.com/imnotseanwtf</a>
     </div>
-  </div>
+  </footer>
+
+  <script>
+    (function () {
+      var items = document.querySelectorAll(".reveal");
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (reduce || !("IntersectionObserver" in window)) {
+        items.forEach(function (el) { el.classList.add("in"); });
+        return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) {
+            e.target.classList.add("in");
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+      items.forEach(function (el) { io.observe(el); });
+    })();
+  </script>
 </body>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
-  integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
 
 </html>
